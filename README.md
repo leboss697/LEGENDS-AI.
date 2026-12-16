@@ -23,9 +23,9 @@
 ---
 
 > [!IMPORTANT]
-> **LEGENDS AI est actuellement en phase de conception.** Ce dépôt présente une vision, des objectifs et une architecture envisagée. Il ne contient pas encore une intelligence artificielle opérationnelle. Les composants décrits comme futurs ou prévus ne doivent pas être considérés comme déjà développés.
+> **LEGENDS AI est un projet expérimental en construction.** Le dépôt présente sa vision et son architecture envisagée, ainsi qu'une première démonstration limitée : **LEGENDS AI Mini V0.1**. Cette mini-version illustre une mémoire persistante et des associations apprises explicitement. Elle ne constitue pas encore le modèle neuronal complet visé par le projet.
 
-## ✦ Présentation
+## 🚀 Première démonstration — LEGENDS AI Mini V0.1\n\nUne première version exécutable est disponible dans [`demo/`](demo/). C'est une **introduction expérimentale** au projet : elle permet de discuter dans un terminal, d'enregistrer des faits, de créer des associations pondérées et d'apprendre des réponses simples. Elle fonctionne localement avec Python et SQLite, sans API ni modèle pré-entraîné.\n\nCette démonstration reste volontairement limitée : elle ne reproduit pas le cerveau humain et ne possède pas encore le réseau neuronal avancé envisagé pour les futures versions. Consultez le [guide de la démonstration](demo/README.md) pour l'installation et les exemples.\n\n## ✦ Présentation
 
 LEGENDS AI est un projet personnel de recherche et de développement dont l'ambition est d'explorer la construction d'une intelligence artificielle conçue autour de composants développés spécifiquement pour le projet.
 
